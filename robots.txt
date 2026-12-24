@@ -3,4 +3,3 @@ Allow: /
 
 Sitemap: https://sinchon-nightlife-note.fx-torihiki.space/sitemap.xml
 Sitemap: https://sinchon-nightlife-note.fx-torihiki.space/sitemap-pages.xml
-
